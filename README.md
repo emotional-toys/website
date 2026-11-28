@@ -41,6 +41,16 @@ The host refreshes APT package lists daily at 03:00 local time and installs avai
 
 The **Site uptime** workflow in GitHub Actions checks the public homepage and both audio tracks every 15 minutes from outside the host. Once the workflow is on the default branch, run it manually from the Actions tab to verify it. The account that enables the schedule can configure GitHub Actions notifications for failed runs. GitHub may pause scheduled workflows on public repositories after 60 days without repository activity.
 
+### Backup and recovery
+
+Keep an encrypted backup off the Pi and refresh it after host configuration changes. Preserve file ownership, permissions, and symlinks. GitHub holds the site source and updater, so the published files under `/var/lib/supertoys/` can be rebuilt from `main`.
+
+- Save the Nginx site configuration and enabled-site symlink, plus any custom Nginx systemd overrides.
+- Save `/etc/cloudflared/config.yml`, the `cloudflared.service` unit, and its systemd overrides. Keep the tunnel token in a password manager or retrieve the connector installation instructions from Cloudflare during recovery.
+- Save `/etc/nftables.conf`, the deployment units, and the local APT and journald overrides. Keep access to the Tailscale admin account so you can enroll a replacement host.
+
+After restoring, use the local console to validate Nginx with `sudo nginx -t` and the firewall with `sudo nft -c -f /etc/nftables.conf` before enabling services. Reboot while you have console access, then verify the public homepage and audio seeking, Tailscale SSH from a second device, and a successful run of the deployment timer. Keep tunnel tokens and Tailscale device credentials out of Git.
+
 ---
 
 ## Internal narration handoff
