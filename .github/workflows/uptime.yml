@@ -1,0 +1,46 @@
+name: Site uptime
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  public-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check homepage and audio seeking
+        shell: bash
+        run: |
+          base_url=https://emotional.toys
+          probe="uptime=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          homepage="$(mktemp)"
+          trap 'rm -f "$homepage"' EXIT
+          options=(--silent --show-error --fail --connect-timeout 5 --max-time 12
+                   --retry 2 --retry-all-errors --retry-delay 2)
+
+          status="$(curl "${options[@]}" --output "$homepage" --write-out '%{http_code}' \
+            "$base_url/?$probe")"
+          if [[ "$status" != 200 ]] || ! grep -Fq '<title>Supertoys' "$homepage"; then
+            echo "::error::Expected the Supertoys homepage (HTTP 200), got HTTP $status"
+            exit 1
+          fi
+          echo "Homepage passed (HTTP $status)"
+
+          check_audio() {
+            local path="$1" expected_type="$2" result
+            result="$(curl "${options[@]}" --range 4096-5119 --max-filesize 1024 \
+              --output /dev/null --write-out '%{http_code} %{content_type} %{size_download}' \
+              "$base_url/$path?$probe")"
+            if [[ "$result" != "206 $expected_type 1024" ]]; then
+              echo "::error::$path returned $result, expected 206 $expected_type 1024"
+              return 1
+            fi
+            echo "$path passed ($result)"
+          }
+
+          check_audio stories/star-mouse/star-mouse-aeonvoice.mp3 audio/mpeg
+          check_audio stories/henry/henry-aeonvoice-prelude.wav audio/wav

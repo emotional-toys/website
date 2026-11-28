@@ -27,6 +27,20 @@ They are research artifacts, not clinical products. The work is guided by privac
 
 This repository contains the static site for [emotional.toys](https://emotional.toys/). The technical narration handoff below is retained for maintainers and internal agents.
 
+### Deployment on the site host
+
+Push site changes to GitHub's `main` branch. The host's `supertoys-update.timer` checks for changes every 15 minutes. The updater publishes each release atomically and keeps the previous release on disk. Nginx serves the active release from `/var/lib/supertoys/current` on port 8080 over loopback. Cloudflare Tunnel serves the public hostname.
+
+- Check the next poll with `systemctl list-timers supertoys-update.timer`.
+- Deploy immediately on the host with `sudo systemctl start supertoys-update.service`.
+- Read deployment and tunnel logs with `sudo journalctl -u supertoys-update.service -u cloudflared.service`. Nginx request and error logs are in `/var/log/nginx/`.
+
+Deployment scripts and systemd units live in `deploy/`. The host runs its installed copy of the updater. Site pushes publish the root web files, media from `assets/` and `stories/`, and public files from `pages/`. The updater also maps the SMTWAA deck to its existing public URL.
+
+The host refreshes APT package lists daily at 03:00 local time and installs available Debian security upgrades at 04:00. Automatic reboots are disabled. Upgrade logs are in `/var/log/unattended-upgrades/`.
+
+The **Site uptime** workflow in GitHub Actions checks the public homepage and both audio tracks every 15 minutes from outside the host. Once the workflow is on the default branch, run it manually from the Actions tab to verify it. The account that enables the schedule can configure GitHub Actions notifications for failed runs. GitHub may pause scheduled workflows on public repositories after 60 days without repository activity.
+
 ---
 
 ## Internal narration handoff
