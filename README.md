@@ -110,3 +110,11 @@ VOICE_PROFILE=Leena make story-audio-default
 - Cadence is implemented in `synthesizer/cadencer/Program.cs`; evolve its pause and segmentation rules there.
 - `PrepareForNarration` keeps the branded spelling `Supertoy` in source text while passing the unambiguous spoken form “Super toy” to the voice engine.
 - If narration fails to load, first verify that the referenced audio file exists, then reload the page.
+
+#### Rootless podman
+
+Yes. Rootless Podman on your ARM64 Pi is a good fit for a private blockchain prototype. Foundry publishes a native ARM64 image, and its Anvil tool runs a local Ethereum development chain without syncing a public blockchain. Setup should be straightforward. Foundry ARM64 releases · Anvil documentation
+
+For the Emotional Toys idea, I’d start with one animal token and test the experience of claiming it and seeing it in a wallet. Run Anvil on demand, give the container CPU and memory limits, and bind its RPC to loopback. You can reach it from your laptop through your existing Tailscale SSH connection without adding a public route. Podman resource limits
+
+I’d skip running an Ethereum mainnet node on this host. The Pi has about 8 GB of RAM and 102 GB free, and a full node calls for substantially more memory and SSD capacity. Anvil lets you find out whether the token adds something to the product before taking on that infrastructure. Ethereum node hardware guidance
