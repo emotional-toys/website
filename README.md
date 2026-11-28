@@ -27,6 +27,12 @@ They are research artifacts, not clinical products. The work is guided by privac
 
 This repository contains the static site for [emotional.toys](https://emotional.toys/). The technical narration handoff below is retained for maintainers and internal agents.
 
+### Tech stack
+
+- **Site** uses HTML, CSS, and JavaScript with browser-native audio playback.
+- **Hosting** runs Nginx and Cloudflare Tunnel on an ARM64 Raspberry Pi. Systemd handles startup, logs, and deployment polling. GitHub Actions checks public uptime, and Tailscale SSH provides administration access.
+- **Animal-token prototype** uses rootless Podman, Foundry Anvil, Solidity, and OpenZeppelin ERC-721 on a private development chain. See the [prototype setup and tech stack](blockchain/README.md).
+
 ### Deployment on the site host
 
 Push site changes to GitHub's `main` branch. The host's `supertoys-update.timer` checks for changes every 15 minutes. The updater publishes each release atomically and keeps the previous release on disk. Nginx serves the active release from `/var/lib/supertoys/current` on port 8080 over loopback. Cloudflare Tunnel serves the public hostname.
