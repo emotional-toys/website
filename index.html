@@ -322,25 +322,25 @@
       text-shadow: 0 18px 35px rgba(20,24,32,.20);
       font-weight: 900;
     }
-    .hero p.heroKicker{
+    .heroKicker{
       margin: 0 0 12px;
-      max-width: none;
-      color: rgba(255,255,255,.96);
-      text-shadow: 0 2px 12px rgba(7,8,12,.38);
-      font-size: clamp(10px, 1.1vw, 13px);
+      color: var(--cool);
+      font-size: 12px;
       font-weight: 800;
-      letter-spacing: .11em;
+      letter-spacing: .15em;
       text-transform: uppercase;
-      white-space: nowrap;
     }
     .heroTitle{
       display: block;
       width: 100%;
-      text-align: left;
-      white-space: normal;
+      text-align: justify;
+      text-justify: inter-word;
+      white-space: nowrap;
     }
     .heroTitle::after{
-      content: none;
+      content: "";
+      display: inline-block;
+      width: 100%;
     }
     .hero p{
       margin: 0 0 24px;
@@ -1070,7 +1070,6 @@
         white-space: normal;
         text-align: left;
       }
-      .heroKicker{ white-space: normal; }
       .storyTitle{ max-width:none; }
       .storyCard::before{ right:16px; }
       .storyLead{ grid-template-columns:96px minmax(0,1fr); gap:14px; }
@@ -1248,10 +1247,10 @@
         </div>
 
         <div class="heroInner">
-          <p class="heroKicker">Soft machines, tender worlds, artificial animals — made for presence, play, and shared meaning.</p>
-          <h1 class="heroTitle">Intuitive Emotional Exploration</h1>
           <div class="heroGrid">
             <div>
+              <p class="heroKicker">Soft machines, tender worlds, artificial animals — made for presence, play, and shared meaning.</p>
+              <h1 class="heroTitle">Intuitive Emotional Exploration</h1>
               <p>We make research companions and stories that invite reflection—about self, society, and the meaning of emotions.</p>
               <p class="heroNote">SMTWAA: Shared Meaning Through Warm Artificial Animals—huggable, animal-inspired companions as gentle mirrors for emotional life.</p>
               <div class="heroButtons">
