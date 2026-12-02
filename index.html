@@ -1249,13 +1249,13 @@
         <div class="heroInner">
           <div class="heroGrid">
             <div>
-              <p class="heroKicker">Soft machines, tender worlds, artificial animals</p>
+              <p class="heroKicker">Soft machines, tender worlds, artificial animals — made for presence, play, and shared meaning.</p>
               <h1 class="heroTitle">Intuitive Emotional Exploration</h1>
               <p>We make research companions and stories that invite reflection—about self, society, and the meaning of emotions.</p>
               <p class="heroNote">SMTWAA: Shared Meaning Through Warm Artificial Animals—huggable, animal-inspired companions as gentle mirrors for emotional life.</p>
               <div class="heroButtons">
-                <a class="btn btn-primary" href="#stories">LISTEN TO A STORY</a>
-                <button class="btn btn-ghost" id="heroLearn">LEARN MORE</button>
+                <a class="btn btn-primary" href="#product-line">MEET PAVIE</a>
+                <a class="btn btn-ghost" href="#stories">LISTEN TO A STORY</a>
               </div>
             </div>
 
@@ -1351,8 +1351,8 @@
     <section id="product-line" aria-labelledby="product-line-title">
       <div class="wrap">
         <div class="sectionTitle">
-          <h2 id="product-line-title">Product line: moving into prototyping</h2>
-          <p>Research gives the companions their purpose; hands-on builds give them a life in the room.</p>
+          <h2 id="product-line-title">Meet Pavie</h2>
+          <p>Our first companion in active prototyping: research made tangible for the room.</p>
         </div>
         <article class="productLine">
           <div class="productLineGrid">
@@ -1875,11 +1875,6 @@
     if(heroBuy){
       heroBuy.addEventListener("click", buyNow);
     }
-
-    // Learn more scroll
-    $("#heroLearn").addEventListener("click", () => {
-      $("#prototypes").scrollIntoView({ behavior: "smooth", block: "start" });
-    });
 
     // Copy email
     $("#copyEmail").addEventListener("click", async () => {
