@@ -21,7 +21,7 @@ Supertoys is also home to three exploratory companion studies:
 - **pavie** — comfort, trust, and huggable presence
 - **letty** — routines, prompts, and long-life resilience
 
-They are research artifacts, not clinical products. The work is guided by privacy, repairability, emotional clarity, and humane boundaries. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
+They are research artifacts, not clinical products. The work is guided by privacy, repairability, emotional clarity, and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
 
 ## For collaborators
 
