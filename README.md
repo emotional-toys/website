@@ -17,11 +17,11 @@ Each story has its own artwork and browser-native playback controls, so listener
 
 Supertoys is also home to three exploratory companion studies:
 
-- **dot** — attention cues and gentle reflection
-- **pavie** — comfort, trust, and huggable presence
+- **pavie** — attention cues and gentle reflection (Prototype A)
+- **rhoda** — a fox-like companion for quiet presence and local conversation (Prototype B)
 - **letty** — routines, prompts, and long-life resilience
 
-They are research artifacts, not clinical products. The work is guided by privacy, repairability, emotional clarity, and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
+They are research artifacts, not clinical products. The work is guided by local, device-centred interaction; privacy; repairability; emotional clarity; consent; and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
 
 ## For collaborators
 
