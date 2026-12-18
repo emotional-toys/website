@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Check homepage and audio seeking
+      - name: Check Emotional Toys homepage and audio seeking
         shell: bash
         run: |
           base_url=https://emotional.toys
@@ -24,8 +24,12 @@ jobs:
 
           status="$(curl "${options[@]}" --output "$homepage" --write-out '%{http_code}' \
             "$base_url/?$probe")"
-          if [[ "$status" != 200 ]] || ! grep -Fq '<title>Supertoys' "$homepage"; then
-            echo "::error::Expected the Supertoys homepage (HTTP 200), got HTTP $status"
+          if [[ "$status" != 200 ]]; then
+            echo "::error::Expected the Emotional Toys homepage to return HTTP 200, got HTTP $status"
+            exit 1
+          fi
+          if ! grep -Fq '<title>Emotional Toys' "$homepage"; then
+            echo "::error::Expected the homepage title to identify Emotional Toys"
             exit 1
           fi
           echo "Homepage passed (HTTP $status)"
