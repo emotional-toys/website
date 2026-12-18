@@ -1,21 +1,21 @@
-# Supertoys
+# Emotional Toys
 
 **Stories and research companions for emotional exploration.**
 
-[Supertoys](https://emotional.toys/) is a listening room and an ongoing study of the small signals that make a companion feel present: a pause, a voice, a gesture, a familiar shape. We make self-produced audio stories alongside animal-inspired research prototypes—not as replacements for human care, but as invitations to reflect on ourselves, one another, and the emotional lives we build around technology.
+[Emotional Toys](https://emotional.toys/) is a listening room and an ongoing study of the small signals that make a companion feel present: a pause, a voice, a gesture, a familiar shape. We make self-produced audio stories alongside animal-inspired research prototypes—not as replacements for human care, but as invitations to reflect on ourselves, one another, and the emotional lives we build around technology.
 
 ## Listen
 
 The site currently features two stories in its listening room:
 
 - **[The Star Mouse](https://emotional.toys/#stories)** — Fredric Brown’s cosmic tale, presented as a 48-minute audio story.
-- **[The Myth of Henry the Supertoy](https://emotional.toys/#stories)** — a short Supertoys narration about Henry, a Supertoy bear, produced with [AeonVoice](https://github.com/cartheur-voice/aeon-voice).
+- **[The Myth of Henry the Supertoy](https://emotional.toys/#stories)** — a short Emotional Toys narration about Henry, a Supertoy bear, produced with [AeonVoice](https://github.com/cartheur-voice/aeon-voice).
 
 Each story has its own artwork and browser-native playback controls, so listeners can settle in without leaving the page.
 
 ## Meet the companions
 
-Supertoys is also home to a constellation of exploratory companion studies:
+Emotional Toys is also home to a constellation of exploratory companion studies:
 
 - **[Dot Pavie](https://dot-pavie.com/)** — a compact bench study of touch, motion, and explainable response
 - **[Rhoda the Fox](https://rhoda-fox.com/)** — a fox-like companion concept for quiet presence and local interaction
