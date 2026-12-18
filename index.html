@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <title>Supertoys - Interactive Intuitive Companions</title>
-  <meta name="description" content="Supertoys explores emotional companionship through active companion prototypes, including pavie and rhoda the fox, and self-produced audio stories." />
+  <meta name="description" content="Supertoys explores emotional companionship through research companions including Dot Pavie, Rhoda the Fox, Henry the Bear, and Letty Fawn, alongside self-produced audio stories." />
   <meta name="keywords" content="Supertoys, AI toys, intelligent toys, audio stories, The Star Mouse, Henry the Supertoy, AeonVoice, AeonVoice.Native, Supertoys.PocketSphinx, Aeon.Supertoy.Tools, Cartheur, free tools, toy companions" />
   <link rel="canonical" href="https://emotional.toys/" />
   <meta property="og:title" content="Supertoys - Interactive Intuitive Companions" />
-  <meta property="og:description" content="Active companion prototypes and self-produced audio stories for reflection, including pavie, rhoda the fox, The Star Mouse, and Henry the Supertoy." />
+  <meta property="og:description" content="Research companions and self-produced audio stories for reflection, including Dot Pavie, Rhoda the Fox, Henry the Bear, Letty Fawn, The Star Mouse, and Henry the Supertoy." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://emotional.toys/" />
   <meta property="og:image" content="https://emotional.toys/assets/toys.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Supertoys - Interactive Intuitive Companions" />
-  <meta name="twitter:description" content="Active companion prototypes and self-produced audio stories for reflection, including pavie, rhoda the fox, The Star Mouse, and Henry the Supertoy." />
+  <meta name="twitter:description" content="Research companions and self-produced audio stories for reflection, including Dot Pavie, Rhoda the Fox, Henry the Bear, Letty Fawn, The Star Mouse, and Henry the Supertoy." />
   <meta name="twitter:image" content="https://emotional.toys/assets/toys.png" />
   <link rel="icon" href="assets/toys.ico" sizes="any" />
   <script type="application/ld+json">
@@ -781,6 +781,12 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
+    .constellationGrid{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-top:18px; }
+    .constellationCard{ display:flex; flex-direction:column; min-height:160px; padding:18px; border:1px solid rgba(255,255,255,.12); border-radius:16px; background:rgba(12,15,22,.58); color:rgba(255,255,255,.78); text-decoration:none; transition:transform .18s ease,border-color .18s ease,background .18s ease; }
+    .constellationCard:hover{ transform:translateY(-3px); border-color:rgba(103,213,232,.55); background:rgba(20,35,52,.76); }
+    .constellationCard strong{ color:#fff; font-size:18px; letter-spacing:-.02em; }
+    .constellationCard p{ margin:9px 0 12px; font-size:13px; line-height:1.5; }
+    .constellationCard span{ margin-top:auto; color:var(--cool); font-size:12px; font-weight:800; letter-spacing:.04em; }
     /* Product line: the bridge between exploratory studies and tangible builds */
     .productLine{
       position:relative;
@@ -1048,6 +1054,7 @@
       .feature:nth-child(1), .feature:nth-child(2){ border-bottom: 1px solid rgba(20,24,32,.06); }
       .cards{ grid-template-columns: 1fr; }
       .productGrid{ grid-template-columns: 1fr; }
+      .constellationGrid{ grid-template-columns:1fr 1fr; }
       .productLineGrid{ grid-template-columns:1fr; }
       .originGrid{ grid-template-columns: 1fr; }
       .card{ grid-template-rows: 240px auto; }
@@ -1221,6 +1228,7 @@
         <a href="#origin">origins</a>
         <a href="#product-line">product line</a>
         <a href="#prototypes">prototypes</a>
+        <a href="#constellation">constellation</a>
         <a href="#origin">smtwaa</a>
         <a href="#contact">contact</a>
       </nav>
@@ -1643,6 +1651,21 @@
           </ul>
         </div>
 
+        <div class="ctaBanner" id="constellation" style="margin-top:18px;">
+          <div class="ctaInner">
+            <div class="sectionTitle">
+              <h3>Companion constellation</h3>
+              <p>Four public research notes, each with its own canonical home and a shared commitment to careful, legible companionship.</p>
+            </div>
+            <div class="constellationGrid">
+              <a class="constellationCard" href="https://rhoda-fox.com/" target="_blank" rel="noreferrer"><strong>Rhoda the Fox</strong><p>A fox companion concept for quiet presence, clear boundaries, and local interaction.</p><span>RHODA-FOX.COM ↗</span></a>
+              <a class="constellationCard" href="https://henry-bear.com/" target="_blank" rel="noreferrer"><strong>Henry the Bear</strong><p>A bear companion concept considering familiar form, calm interaction, and thoughtful agency.</p><span>HENRY-BEAR.COM ↗</span></a>
+              <a class="constellationCard" href="https://letty-fawn.com/" target="_blank" rel="noreferrer"><strong>Letty Fawn</strong><p>A mobile research study of routine, movement, gentle prompts, and long-life resilience.</p><span>LETTY-FAWN.COM ↗</span></a>
+              <a class="constellationCard" href="https://dot-pavie.com/" target="_blank" rel="noreferrer"><strong>Dot Pavie</strong><p>A compact bench study of touch, motion, and explainable expressive response.</p><span>DOT-PAVIE.COM ↗</span></a>
+            </div>
+          </div>
+        </div>
+
         <div class="ctaBanner" style="margin-top:18px;">
           <div class="ctaInner">
             <h3>Follow the research</h3>
@@ -1753,6 +1776,7 @@
           <a class="btn btn-ghost" href="#origin">origins</a>
           <a class="btn btn-ghost" href="#product-line">product line</a>
           <a class="btn btn-ghost" href="#prototypes">prototypes</a>
+          <a class="btn btn-ghost" href="#constellation">constellation</a>
           <a class="btn btn-ghost" href="#origin">smtwaa</a>
           <a class="btn btn-ghost" href="#contact">contact</a>
           <button class="btn btn-primary" id="menuBuy">GET UPDATES</button>

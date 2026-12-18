@@ -13,6 +13,13 @@
 
 ## Context
 
-- The work includes exploratory, animal-inspired research companions: dot, letty, and pavie.
+- The work includes exploratory, animal-inspired research companions: Dot Pavie, Rhoda the Fox, Henry the Bear, and Letty Fawn.
 - These are research prototypes; the site makes no clinical claims or therapeutic guarantees.
 - Contact: [toys@ratio.club](mailto:toys@ratio.club)
+
+## Companion constellation
+
+- [Rhoda the Fox](https://rhoda-fox.com/): fox companion concept for quiet presence and clear boundaries.
+- [Henry the Bear](https://henry-bear.com/): bear companion concept for familiar form and thoughtful agency.
+- [Letty Fawn](https://letty-fawn.com/): mobile study for routines, movement, gentle prompts, and long-life resilience.
+- [Dot Pavie](https://dot-pavie.com/): bench study for touch, motion, and explainable expressive response.

@@ -15,13 +15,18 @@ Each story has its own artwork and browser-native playback controls, so listener
 
 ## Meet the companions
 
-Supertoys is also home to three exploratory companion studies:
+Supertoys is also home to a constellation of exploratory companion studies:
 
-- **pavie** — attention cues and gentle reflection (Prototype A)
-- **rhoda** — a fox-like companion for quiet presence and local conversation (Prototype B)
-- **letty** — routines, prompts, and long-life resilience
+- **[Dot Pavie](https://dot-pavie.com/)** — a compact bench study of touch, motion, and explainable response
+- **[Rhoda the Fox](https://rhoda-fox.com/)** — a fox-like companion concept for quiet presence and local interaction
+- **[Henry the Bear](https://henry-bear.com/)** — a bear companion concept for familiar form and thoughtful agency
+- **[Letty Fawn](https://letty-fawn.com/)** — a mobile study of routines, prompts, and long-life resilience
 
 They are research artifacts, not clinical products. The work is guided by local, device-centred interaction; privacy; repairability; emotional clarity; consent; and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
+
+### Domain protection
+
+Canonical names and redirect-only aliases are recorded in [domains.md](domains.md). The redirect rules are enforced at Cloudflare, not by this static site repository.
 
 ## For collaborators
 
