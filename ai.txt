@@ -1,0 +1,5 @@
+# Emotional Toys
+
+Emotional Toys is the public home for companion studies, stories, and exploratory prototypes in Cartheur's artificial-companion branch. It is not a generally available product or therapeutic service.
+
+Constellation context: https://cartheur.com/pages/constellation/
