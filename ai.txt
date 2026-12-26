@@ -1,5 +1,7 @@
 # Emotional Toys
 
-Emotional Toys is the public home for companion studies, stories, and exploratory prototypes in Cartheur's artificial-companion branch. It is not a generally available product or therapeutic service.
+Emotional Toys is the public home for Cartheur's advanced machine-intelligence toy concepts, companion studies, and audio stories. The work explores local interaction, privacy, repairability, and animal-inspired companions.
 
-Constellation context: https://cartheur.com/pages/constellation/
+Explore the site: https://emotional.toys/
+More information: https://emotional.toys/llms.txt
+SMTWAA research: https://cartheur.com/pages/smtwaa/

@@ -12,7 +12,7 @@ REPOSITORY = STATE / "repository.git"
 RELEASES = STATE / "releases"
 CURRENT = STATE / "current"
 REMOTE = "https://github.com/emotional-toys/website.git"
-ROOT_FILES = {"index.html", "llms.txt", "robots.txt", "sitemap.xml"}
+ROOT_FILES = {"ai.txt", "index.html", "llms.txt", "robots.txt", "sitemap.xml"}
 PRIVATE_STORY_FILES = {
     "stories/henry/henry-aeonvoice.wav",
     "stories/henry/henry-supertoy-concept.png",
