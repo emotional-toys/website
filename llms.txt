@@ -9,12 +9,12 @@
 ## Audio stories
 
 - [The Star Mouse](https://emotional.toys/#stories): A 48-minute audio story by Fredric Brown, presented by Emotional Toys. Audio: [MP3](https://emotional.toys/stories/star-mouse/star-mouse-aeonvoice.mp3).
-- [The Myth of Henry the Supertoy](https://emotional.toys/#stories): An Emotional Toys narration about Henry, a Supertoy bear, produced with [AeonVoice](https://github.com/cartheur-voice/aeon-voice). Audio: [WAV](https://emotional.toys/stories/henry/henry-aeonvoice-prelude.wav).
+- [Henry the Bear](https://emotional.toys/#stories): An Emotional Toys narration about Henry, voiced with Kokoro. Audio: [WAV](https://emotional.toys/stories/henry/henry-kokoro-heart-090-prelude.wav).
 
 ## Context
 
 - The work includes exploratory, animal-inspired research companions: Dot Pavie, Rhoda the Fox, Henry the Bear, and Letty Fawn.
-- These are research prototypes; the site makes no clinical claims or therapeutic guarantees.
+- These are research prototypes exploring advanced machine-intelligence toys.
 - Contact: [toys@ratio.club](mailto:toys@ratio.club)
 
 ## Companion constellation

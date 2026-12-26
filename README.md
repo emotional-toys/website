@@ -9,7 +9,7 @@
 The site currently features two stories in its listening room:
 
 - **[The Star Mouse](https://emotional.toys/#stories)** — Fredric Brown’s cosmic tale, presented as a 48-minute audio story.
-- **[The Myth of Henry the Supertoy](https://emotional.toys/#stories)** — a short Emotional Toys narration about Henry, a Supertoy bear, produced with [AeonVoice](https://github.com/cartheur-voice/aeon-voice).
+- **[Henry the Bear](https://emotional.toys/#stories)** — a short Emotional Toys narration about Henry, voiced with Kokoro.
 
 Each story has its own artwork and browser-native playback controls, so listeners can settle in without leaving the page.
 
@@ -22,7 +22,7 @@ Emotional Toys is also home to a constellation of exploratory companion studies:
 - **[Henry the Bear](https://henry-bear.com/)** — a bear companion concept for familiar form and thoughtful agency
 - **[Letty Fawn](https://letty-fawn.com/)** — a mobile study of routines, prompts, and long-life resilience
 
-They are research artifacts, not clinical products. The work is guided by local, device-centred interaction; privacy; repairability; emotional clarity; consent; and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
+These advanced machine-intelligence toy concepts are guided by local, device-centred interaction; privacy; repairability; emotional clarity; consent; and humane boundaries. SMTWAA stands for **Shared Meaning Through Warm Artificial Animals**. Explore the [site](https://emotional.toys/) to meet them and read about the SMTWAA and KSEM research context.
 
 ### Domain protection
 
@@ -70,7 +70,7 @@ The site includes a cadence-focused story synthesizer that builds against the lo
 
 - Story input (default): `docs/myth-henry-the-supertoy`
 - Narration output (default): `stories/henry/henry-aeonvoice.wav`
-- Website playback integration: `index.html` (the Stories section; native controls, no automatic playback)
+- Website playback integration: `index.html` (the Stories section uses the Kokoro Heart version; native controls, no automatic playback)
 - Cadence project: `synthesizer/cadencer`
 - Regeneration script: `scripts/synthesize-story-audio.sh`
 
@@ -109,10 +109,14 @@ VOICE_PROFILE=Leena make story-audio-default
 
 - `stories/star-mouse/star-mouse-aeonvoice.mp3` — *The Star Mouse*
 - `stories/star-mouse/star-mouse.jpg` — story cover artwork
-- `stories/henry/henry-guardian-night.avif` — optimized story cover artwork
-- `stories/henry/henry-guardian-night.webp` — fallback story cover artwork
-- `stories/henry/henry-aeonvoice.wav` — mastered narration source
-- `stories/henry/henry-aeonvoice-prelude.wav` — web playback master, with the voiced title followed by a seven-second atmosphere prelude
+- `stories/henry/henry-window-seat-v2.png` — story cover artwork source
+- `stories/henry/henry-window-seat-v2.avif` — optimized story cover artwork
+- `stories/henry/henry-window-seat-v2.webp` — fallback story cover artwork
+- `stories/henry/henry-aeonvoice.wav` — synthesized narration source
+- `stories/henry/henry-aeonvoice-prelude.wav` — web playback version, with the voiced title followed by an atmosphere prelude
+- `stories/henry/henry-kokoro.wav` — alternate Kokoro narration, voice only
+- `stories/henry/henry-kokoro-prelude.wav` — Kokoro narration with the same atmosphere prelude as the AeonVoice version
+- `stories/henry/henry-kokoro-heart-090-prelude.wav` — slower Heart voice narration with the same prelude
 
 ### Maintenance notes
 
